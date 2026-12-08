@@ -1,0 +1,7 @@
+{
+  "version": "2.1",
+  "notes": "新增应用内检查更新、下载校验与系统安装入口；优化选择其他账号界面并支持删除账号。",
+  "apk_url": "https://github.com/climb778/xiangcai-shanghaoqi-updates/releases/download/v2.1/xiangcai-shanghaoqi-v2.1-debug.apk",
+  "sha256": "49bde72fee168a5b65c0fce53a2bbd803378be0780acbb3b42b6976c6e6242ac",
+  "size": 8871451
+}
